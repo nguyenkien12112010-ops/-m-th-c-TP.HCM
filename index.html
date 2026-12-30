@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    .box1{
+        width: 200px;
+    }
+    .box2{
+      display: flex;
+      margin: auto;
+    }
+    .box3{
+      height: 150px;
+      width: 150px;
+    }
+    .container{
+      font-size: 20px;
+    }
+    h2{
+      font-size:21px
+    }
+    h3{
+      font-style: italic;
+      font-weight: bold;
+      color: #ff0000;
+        font-size: 35px;
+    }
+    h4{
+        font-size: 10px;
+    }
+    .card{
+      border: #0a478e;
+    }
+    iframe{
+      width: 230px;
+    }
+    
+article, aside, figcaption, figure, footer, header, hgroup, legend, main, nav, section {
+    display: block;
+}
+*, :after, :before {
+    box-sizing: border-box;
+}
+user agent stylesheet
+
+
+/* Căn đều các món ăn */
+.container.mt-5 .row {
+    display: flex;
+    justify-content: center;
+    row-gap: 30px;
+}
+
+/* Mỗi món ăn chiếm 1/4 hàng */
+.container.mt-5 .col-md-3 {
+    display: flex;
+}
+
+/* Khung món ăn */
+.container.mt-5 .card {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* Hình ảnh các món ăn */
+.box1 {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Tên món ăn */
+.card-body h3 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Link tìm hiểu thêm */
+.card-link {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Hiển thị trên điện thoại */
+@media (max-width: 768px) {
+    .container.mt-5 .col-md-3 {
+        width: 50%;
+    }
+}
+
+.footer {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  color: white;
+  padding: 40px 30px 15px;
+  margin-top: 50px;
+  /* Gán nền gradient giống header vào đây để phủ full chiều ngang */
+  background: linear-gradient(90deg, #f8d7da, #ff0000);
+}
+
+.footer-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto; /* Căn giữa nội dung bên trong */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  box-sizing: border-box;
+}
+
+.footer-col {
+    width: 25%;
+}
+
+.footer-col h4 {
+    color: orange;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: orange;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .footer-col {
+        width: 45%;
+    }
+}
+#carouselExample .carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.card .card-body .card-link {
+    display: inline-block;
+    background-color: #c92a2a;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 7px 20px;
+    border-radius: 20px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card .card-body .card-link:hover {
+    background-color: #9e1b18;
+    color: #fff;
+    transform: translateY(-1px);
+}
+.custom-nav {
+    background: #fff8f7;
+    border: 2px solid #c92a2a;
+    border-radius: 8px;
+    padding: 6px 14px;
+    
+}
+
+.custom-nav .navbar-brand {
+    border: 1.5px solid #c92a2a;
+    border-radius: 6px;
+    padding: 4px 12px;
+    background-color: #df6f6f;
+    color: #c92a2a !important;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.custom-nav .navbar-brand:hover {
+    background-color: #c92a2a;
+    color: #ffffff !important;
+}
+
+
+
+.custom-nav .form-control {
+  background-color: #fff7f7;
+  
+  color: #2b2b2b;
+}
+
+.custom-nav .form-control:focus {
+  
+  border-color: #fff;
+}
+
+.btn-search-gold {
+  color: #fff;
+  background: #8f1414;
+  
+}
+
+.btn-search-gold:hover,
+.btn-search-gold:focus {
+  color: #8f1414;
+  
+}
+  </style>
+  
+</head>
+<body>
+
+<div class="container-fluid p-5  text-white text-center " style="background: linear-gradient(135deg, #ff0000, #ff0000)"> 
+  <h1>ẨM THỰC TP.HCM</h1>
+  <img class="box3" src="./image/logo.jpg">
+  <h2>ĐA DẠNG TRONG NƯỚC</h2>
+  <h1></h1>
+</div>
+
+<!-- nav -->
+<div class="row">
+  <nav class="navbar navbar-expand-lg navbar-dark custom-nav">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><i class=""></i>Giới Thiệu Ẩm Thực</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true"><i class=""></i></a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-search-gold" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</div>
+  <div class="container">
+  <div class="container mt-5">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="./image/anhluot1.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="./image/anhluot2.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="./image/anhluot3.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item" data-bs-interval="1000">
+      <img src="./image/anhluot4.jpg" class="d-block w-100">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  </div>
+  
+<!-- nav -->
+<div class="container mt-5 ">
+    <div class="row">
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/banhmi.jpg" alt="" width=""   >
+            <div class="card-body">
+        <h3>Bánh mì</h3>
+        <a href="menu1.html" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/banhmichao.jpg" alt="" width="300px">
+            <div class="card-body">
+        <h3>Bánh mì chảo</h3> 
+        <a href="" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/banhminuong.jpg" alt="" width="285px">
+            <div class="card-body">
+        <h3>Bánh mì nướng</h3> 
+        <a href="#" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/banhtrangtron.jpg" alt="" width="290px">
+            <div class="card-body">
+        <h3>Bánh tráng trộn</h3> 
+        <a href="#" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>
+      </div>
+    </div>
+    <div class="container mt-5 ">
+    <div class="row">
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/banhxeo.jpg" alt="" width=""   >
+            <div class="card-body">
+        <h3>Bánh xèo</h3>
+        <a href="menu3.html" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/bundaumamtom.jpg" alt="" width="300px">
+            <div class="card-body">
+        <h3>Bún đậu mắm tôm</h3> 
+        <a href="" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/cavienchien.jpg" alt="" width="285px">
+            <div class="card-body">
+        <h3>Cá viên chiêm</h3> 
+        <a href="#" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>  
+      </div>
+      <div class="col-md-3 ">
+        <div class="card">
+            <img class="box1" src="./image/comtam.jpg" alt="" width="290px">
+            <div class="card-body">
+        <h3>Cơm tấm</h3> 
+        <a href="menu2.html" class="card-link">Tìm hiểu thêm</a>
+             </div>
+        </div>
+      </div>
+    </div>
+    
+      <div class="row">
+  <div class="col-md-12">
+  
+    <button type="button"
+    class="btn"
+    data-bs-toggle="modal"
+    data-bs-target="#myModal"
+    style="background: linear-gradient(135deg, #ffffff, #ff0000); color: #fff; border: none; box-shadow: none;">
+Chi Nhánh
+</button>
+  </div>
+</div>
+</div>
+</div>
+
+
+      <!-- Modal Header -->
+  <div class="modal" id="myModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title">Khu phố ẩm thực TP.HCM</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+      <!-- Modal body -->
+        
+<div class="container mt-5">
+    <h2 class="text-center">Chi Nhánh Khu Phố Ẩm Thực</h2>
+
+    <div class="row mt-4">
+        <div class="col-md-7">
+            <h5>Thông tin chi nhánh:</h5>
+            <ul>
+                <li>
+                  <iframe
+            src="https://www.google.com/maps?q=C%C6%A1m+Qu%C3%AA+D%C6%B0%E1%BB%A3ng+B%E1%BA%A7u+40E+Ng%C3%B4+%C4%90%E1%BB%A9c+K%E1%BA%BF+TPHCM&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+       </li>
+                <li>Giờ mở cửa: 10H sáng</li>
+                <li>Liên hệ: 0900000 biết</li>
+            </ul>
+            <p>
+                Khu phố ẩm thực là nơi tập trung nhiều
+                món ăn ngon và đặc sản nổi tiếng của
+                Thành phố Hồ Chí Minh.
+            </p>
+
+            <p>
+                Tại đây, thực khách có thể thưởng thức
+                nhiều món ăn hấp dẫn như bánh mì,
+                cơm tấm, bánh xèo, bún thịt nướng,
+                hủ tiếu và nhiều món ăn đường phố khác.
+            </p>
+
+            <p>
+                Không gian ẩm thực thường rất nhộn nhịp,
+                đa dạng các quán ăn với nhiều phong cách
+                chế biến và hương vị khác nhau.
+            </p>
+
+            <p>
+                Đây không chỉ là địa điểm thưởng thức
+                ẩm thực mà còn là nơi giao lưu văn hóa,
+                thu hút người dân địa phương và du khách.
+            </p>
+
+            <h5>Điểm nổi bật:</h5>
+            <ul>
+                <li>Nhiều món ăn đặc sản hấp dẫn.</li>
+                <li>Không gian ăn uống nhộn nhịp.</li>
+                <li>Giá cả đa dạng.</li>
+                <li>Phù hợp cho gia đình và bạn bè.</li>
+            </ul>
+
+            
+        </div>
+    </div>
+</div>
+</div>
+
+      <!-- Modal footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <footer class="footer" data-v-ce694750="" style="background: linear-gradient(135deg, #ff0000, #ff0000)">
+  
+
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h4>KHU PHỐ ẨM THỰC</h4>
+            <p>Khám phá những món ăn ngon và đặc sản TP.HCM.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>LIÊN KẾT</h4>
+            <p><a href="index.html">Trang chủ</a></p>
+            <p><a href="#">Giới thiệu</a></p>
+            <p><a href="#">Chi nhánh</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h4>ẨM THỰC</h4>
+            <p><a href="#">Bánh mì</a></p>
+            <p><a href="#">Cơm tấm</a></p>
+            <p><a href="#">Bánh xèo</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h4>LIÊN HỆ</h4>
+            <p>TP. Hồ Chí Minh</p>
+            <p>Email: kienamthuc@gmail.com</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="copyright">
+        © 2026 Nguyễn Trung Kiên
+        <p>Thiết kế bởi: Tổ hợp cực mạnh 1 mình tui</p>
+    </div>
+</footer>
+
+
+</body>
+</html>
